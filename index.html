@@ -3,1667 +3,2165 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEXUS TECH - Masa Depan Dimulai Disini</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>NeuroTech - Future Technology Solutions</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@300;400;600&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-white: #ffffff;
+            --secondary-white: #f8fafc;
+            --gray-dark: #1a1a1a;
+            --gray-medium: #2d2d2d;
+            --gray-light: #404040;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --glass-hover: rgba(255, 255, 255, 0.08);
+            --shadow-glow: 0 0 30px rgba(255, 255, 255, 0.1);
+            --text-glow: 0 0 20px rgba(255, 255, 255, 0.8);
+            --scanner-color: rgba(255, 255, 255, 0.3);
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+            color: var(--primary-white);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .orbitron { font-family: 'Orbitron', monospace; }
+        .jetbrains { font-family: 'JetBrains Mono', monospace; }
+
+        /* Enhanced Video Background */
+        .video-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -3;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(1.2);
+        }
+
+        .video-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.9) 100%);
+            z-index: -2;
+        }
+
+        /* Advanced Glass Effect */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+        }
+
+        .glass:hover {
+            background: var(--glass-hover);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-glow);
+        }
+
+        /* Holographic Effects */
+        .holographic {
+            position: relative;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.05) 50%, transparent 70%);
+            background-size: 200% 200%;
+            animation: holographicShine 3s ease-in-out infinite;
+        }
+
+        @keyframes holographicShine {
+            0%, 100% { background-position: 0% 0%; }
+            50% { background-position: 100% 100%; }
+        }
+
+        /* Scanner Lines */
+        .scanner::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--scanner-color), transparent);
+            animation: scanner 2s linear infinite;
+        }
+
+        @keyframes scanner {
+            0% { transform: translateY(-2px); }
+            100% { transform: translateY(300px); }
+        }
+
+        /* Text Effects */
+        .text-glow { text-shadow: var(--text-glow); }
+        .text-hologram {
+            background: linear-gradient(45deg, #ffffff, #e2e8f0, #ffffff);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: hologramText 4s ease-in-out infinite;
+        }
+
+        @keyframes hologramText {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Advanced Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-10px) rotate(1deg); }
+            75% { transform: translateY(-5px) rotate(-1deg); }
+        }
+
+        @keyframes digitalGlitch {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+        }
+
+        @keyframes dataFlow {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100vw); }
+        }
+
+        @keyframes pulse3D {
+            0%, 100% { transform: scale(1) rotateY(0deg); }
+            50% { transform: scale(1.05) rotateY(5deg); }
+        }
+
+        @keyframes matrixFall {
+            0% { opacity: 1; transform: translateY(-100vh); }
+            100% { opacity: 0; transform: translateY(100vh); }
+        }
+
+        .animate-float { animation: float 8s ease-in-out infinite; }
+        .animate-glitch { animation: digitalGlitch 0.3s infinite; }
+        .animate-pulse3d { animation: pulse3D 4s ease-in-out infinite; }
+
+        /* Navbar Enhancements */
+        .navbar {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .navbar.scrolled {
+            background: rgba(0, 0, 0, 0.9);
+            backdrop-filter: blur(30px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Data Flow Effect */
+        .data-flow {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.6);
+            animation: dataFlow 3s linear infinite;
+        }
+
+        
+        /* Geometric Shapes */
+        .geometric-bg {
+            position: absolute;
+            pointer-events: none;
+            opacity: 0.1;
+        }
+
+        .geometric-bg::before,
+        .geometric-bg::after {
+            content: '';
+            position: absolute;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .geometric-bg::before {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite reverse;
+        }
+
+        .geometric-bg::after {
+            width: 80px;
+            height: 80px;
+            transform: rotate(45deg);
+            animation: float 8s ease-in-out infinite;
+        }
+
+        /* Button Improvements */
+        .btn-futuristic {
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 14px 32px;
+            border-radius: 50px;
+            color: var(--primary-white);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-futuristic::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-futuristic:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.4);
+            background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0.1) 100%);
+        }
+
+        .btn-futuristic:hover::before {
+            left: 100%;
+        }
+
+        /* Service Card Enhancements */
+        .service-card {
+            height: 350px;
+            position: relative;
+            overflow: hidden;
+            perspective: 1000px;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(from 0deg, transparent, rgba(255,255,255,0.05), transparent);
+            animation: rotate360 8s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes rotate360 {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Stats Counter Enhancements */
+        .stat-container {
+            position: relative;
+            perspective: 1000px;
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, #ffffff, #e2e8f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 20px rgba(255,255,255,0.3));
+        }
+
+        /* Timeline Improvements */
+        .timeline-container {
+            position: relative;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, 
+                rgba(255,255,255,0.8) 0%, 
+                rgba(255,255,255,0.4) 50%, 
+                rgba(255,255,255,0.1) 100%);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 80px;
+            margin-bottom: 60px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 16px;
+            top: 0;
+            width: 18px;
+            height: 18px;
+            background: radial-gradient(circle, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.4) 100%);
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(255,255,255,0.4);
+            animation: pulse3D 3s ease-in-out infinite;
+        }
+
+        /* Portfolio Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            perspective: 1000px;
+        }
+
+        .portfolio-item {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .portfolio-item:hover {
+            transform: rotateY(10deg) rotateX(5deg) translateZ(20px);
+        }
+
+        /* Loading Bars */
+        .loading-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .loading-bar::after {
+            content: '';
+            position: absolute;
+            left: -100%;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+            animation: loadingSlide 2s ease-in-out infinite;
+        }
+
+        @keyframes loadingSlide {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        /* Circuit Board Pattern */
+        .circuit-pattern {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(255,255,255,0.3) 2px, transparent 2px),
+                radial-gradient(circle at 80% 20%, rgba(255,255,255,0.3) 2px, transparent 2px),
+                linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px),
+                linear-gradient(0deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 100px 100px, 100px 100px, 50px 50px, 50px 50px;
+            animation: circuitMove 20s linear infinite;
+        }
+
+        @keyframes circuitMove {
+            0% { background-position: 0 0, 100px 100px, 0 0, 0 0; }
+            100% { background-position: 100px 100px, 0 0, 50px 50px, 50px 50px; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .stat-number { font-size: 2.5rem; }
+            .timeline-item { padding-left: 60px; }
+            .timeline-container::before { left: 20px; }
+            .timeline-item::before { left: 11px; }
+            .service-card { height: 320px; }
+            .portfolio-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.2));
+            border-radius: 10px;
+            border: 2px solid rgba(0, 0, 0, 0.8);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.4));
+        }
+
+        /* Glowing Elements */
+        .glow-element {
+            position: relative;
+        }
+
+        .glow-element::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .glow-element:hover::before {
+            opacity: 1;
+        }
+    </style>
 </head>
 <body>
-    <!-- Video Background -->
-    <video class="video-bg" autoplay muted loop>
-        <source src="https://assets.mixkit.co/videos/preview/mixkit-digital-futuristic-space-with-floating-particles-35820-large.mp4" type="video/mp4">
+    <!-- Enhanced Video Background -->
+    <video autoplay muted loop class="video-background">
+        <source src="https://sample-videos.com/zip/10mp4/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4">
     </video>
+    <div class="video-overlay"></div>
+    <div class="circuit-pattern"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar glass-effect">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-atom"></i>
-                <span class="logo-text">NEXUS</span>
+    <!-- Enhanced Geometric Background -->
+    <div class="geometric-bg" style="top: 10%; left: 10%;"></div>
+    <div class="geometric-bg" style="top: 60%; right: 15%;"></div>
+    <div class="geometric-bg" style="bottom: 20%; left: 20%;"></div>
+
+    <!-- Data Flow Elements -->
+    <div class="data-flow" style="top: 20%; animation-delay: 0s;"></div>
+    <div class="data-flow" style="top: 40%; animation-delay: 1s;"></div>
+    <div class="data-flow" style="top: 70%; animation-delay: 2s;"></div>
+
+    <!-- Enhanced Navigation -->
+    <nav class="navbar glass px-10 py-5 rounded-full glow-element">
+        <div class="flex items-center justify-between w-full max-w-5xl">
+            <div class="orbitron text-2xl font-black text-hologram">
+                <span class="jetbrains">&lt;</span>NeuroTech<span class="jetbrains">/&gt;</span>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Beranda</a></li>
-                <li><a href="#about" class="nav-link">Tentang</a></li>
-                <li><a href="#services" class="nav-link">Layanan</a></li>
-                <li><a href="#technology" class="nav-link">Teknologi</a></li>
-                <li><a href="#team" class="nav-link">Tim</a></li>
-                <li><a href="#contact" class="nav-link">Kontak</a></li>
-            </ul>
-            <div class="nav-controls">
-                <button class="theme-toggle" id="themeToggle">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <div class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+            <div class="hidden md:flex space-x-10 jetbrains text-sm font-medium">
+                <a href="#home" class="hover:text-white hover:text-glow transition-all duration-300 relative group">
+                    <span>01.</span> BERANDA
+                    <div class="absolute bottom-0 left-0 w-0 h-0.5 bg-white group-hover:w-full transition-all duration-300"></div>
+                </a>
+                <a href="#about" class="hover:text-white hover:text-glow transition-all duration-300 relative group">
+                    <span>02.</span> TENTANG
+                    <div class="absolute bottom-0 left-0 w-0 h-0.5 bg-white group-hover:w-full transition-all duration-300"></div>
+                </a>
+                <a href="#services" class="hover:text-white hover:text-glow transition-all duration-300 relative group">
+                    <span>03.</span> LAYANAN
+                    <div class="absolute bottom-0 left-0 w-0 h-0.5 bg-white group-hover:w-full transition-all duration-300"></div>
+                </a>
+                <a href="#portfolio" class="hover:text-white hover:text-glow transition-all duration-300 relative group">
+                    <span>04.</span> PORTFOLIO
+                    <div class="absolute bottom-0 left-0 w-0 h-0.5 bg-white group-hover:w-full transition-all duration-300"></div>
+                </a>
+                <a href="#contact" class="hover:text-white hover:text-glow transition-all duration-300 relative group">
+                    <span>05.</span> KONTAK
+                    <div class="absolute bottom-0 left-0 w-0 h-0.5 bg-white group-hover:w-full transition-all duration-300"></div>
+                </a>
             </div>
+            <button class="md:hidden text-white text-xl">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-particles"></div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1 class="hero-title">
-                    <span class="glitch" data-text="MASA DEPAN">MASA DEPAN</span>
-                    <br>
-                    <span class="highlight">TEKNOLOGI</span>
+    <!-- Enhanced Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="animate-float mb-12">
+                <div class="jetbrains text-lg mb-4 opacity-70">
+                    &gt; System.Initialize("NeuroTech")
+                </div>
+                <h1 class="orbitron text-7xl md:text-9xl font-black mb-8 leading-tight">
+                    <span class="text-hologram glitch-text">NEURO</span><span class="text-glow">TECH</span>
                 </h1>
-                <p class="hero-subtitle">Membangun solusi inovatif untuk dunia yang lebih maju dengan teknologi AI, IoT, dan Blockchain terdepan</p>
-                <div class="hero-buttons">
-                    <button class="btn btn-primary glass-btn">
-                        <span>Jelajahi Sekarang</span>
-                        <i class="fas fa-rocket"></i>
+                <div class="loading-bar mb-8 max-w-md mx-auto"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto mb-12">
+                <p class="text-xl md:text-2xl mb-4 font-light leading-relaxed">
+                    <span class="jetbrains text-gray-400">//</span> Transformasi Digital untuk Masa Depan
+                </p>
+                <p class="text-lg opacity-80 leading-relaxed">
+                    Solusi teknologi canggih berbasis AI, Blockchain, dan Quantum Computing 
+                    untuk mengakselerasi evolusi bisnis Anda menuju era digital 5.0
+                </p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <button class="btn-futuristic group">
+                    <i class="fas fa-rocket mr-3 group-hover:animate-pulse"></i>
+                    EKSPLORASI TEKNOLOGI
+                </button>
+                <button class="glass px-10 py-4 rounded-full hover:bg-white hover:text-black transition-all duration-300 border-2 border-white border-opacity-20 group">
+                    <i class="fas fa-play mr-3 group-hover:scale-110 transition-transform"></i>
+                    LIHAT DEMO SISTEM
+                </button>
+            </div>
+
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <div class="w-6 h-10 border-2 border-white border-opacity-30 rounded-full flex justify-center">
+                    <div class="w-1 h-3 bg-white bg-opacity-60 rounded-full mt-2 animate-pulse"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced About Section -->
+    <section id="about" class="py-32 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <div class="jetbrains text-sm mb-4 text-gray-400">
+                    &gt; About.execute()
+                </div>
+                <h2 class="orbitron text-5xl md:text-7xl font-bold mb-8 text-hologram">
+                    TENTANG KAMI
+                </h2>
+                <p class="text-xl max-w-4xl mx-auto opacity-90 leading-relaxed">
+                    Perusahaan teknologi inovatif yang memimpin transformasi digital melalui 
+                    penelitian dan pengembangan teknologi masa depan
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+                <div class="glass p-12 holographic scanner">
+                    <div class="jetbrains text-sm mb-4 text-gray-400">&gt; Mission.primary</div>
+                    <h3 class="orbitron text-3xl font-bold mb-6 text-glow">VISI REVOLUSIONER</h3>
+                    <p class="mb-8 text-lg leading-relaxed">
+                        Menjadi pionir global dalam teknologi masa depan, menciptakan ekosistem digital 
+                        yang mengintegrasikan kecerdasan artifisial, blockchain, dan komputasi kuantum 
+                        untuk membangun peradaban teknologi yang berkelanjutan.
+                    </p>
+                    
+                    <div class="jetbrains text-sm mb-4 text-gray-400">&gt; Mission.secondary</div>
+                    <h3 class="orbitron text-3xl font-bold mb-6 text-glow">MISI TRANSFORMASI</h3>
+                    <p class="text-lg leading-relaxed">
+                        Mengembangkan solusi teknologi yang tidak hanya canggih tetapi juga etis, 
+                        aksesible, dan bermanfaat untuk kemajuan umat manusia dalam menghadapi 
+                        tantangan era digital yang terus berkembang.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="stat-container glass p-8 text-center glow-element animate-pulse3d">
+                        <div class="stat-number orbitron">1000<span class="text-2xl">+</span></div>
+                        <div class="jetbrains text-sm text-gray-400 mt-2">projects.completed</div>
+                        <p className="text-base">Proyek Tersertifikasi</p>
+                    </div>
+                    <div class="stat-container glass p-8 text-center glow-element animate-pulse3d" style="animation-delay: 0.5s;">
+                        <div class="stat-number orbitron">150<span class="text-2xl">+</span></div>
+                        <div class="jetbrains text-sm text-gray-400 mt-2">team.experts</div>
+                        <p className="text-base">Teknologi Ahli</p>
+                    </div>
+                    <div class="stat-container glass p-8 text-center glow-element animate-pulse3d" style="animation-delay: 1s;">
+                        <div class="stat-number orbitron">99<span class="text-2xl">%</span></div>
+                        <div class="jetbrains text-sm text-gray-400 mt-2">client.satisfaction</div>
+                        <p className="text-base">Kepuasan Klien</p>
+                    </div>
+                    <div class="stat-container glass p-8 text-center glow-element animate-pulse3d" style="animation-delay: 1.5s;">
+                        <div class="stat-number orbitron">24<span class="text-lg">/7</span></div>
+                        <div class="jetbrains text-sm text-gray-400 mt-2">support.system</div>
+                        <p className="text-base">Support Aktif</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Values -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-8 text-center holographic glow-element">
+                    <div class="w-16 h-16 mx-auto mb-6 glass rounded-full flex items-center justify-center">
+                        <i class="fas fa-lightbulb text-2xl"></i>
+                    </div>
+                    <h4 class="orbitron text-xl font-bold mb-4">INOVASI</h4>
+                    <p class="text-sm opacity-90">Selalu mengeksplorasi batas-batas teknologi untuk menciptakan solusi revolusioner</p>
+                </div>
+                <div class="glass p-8 text-center holographic glow-element">
+                    <div class="w-16 h-16 mx-auto mb-6 glass rounded-full flex items-center justify-center">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h4 class="orbitron text-xl font-bold mb-4">KEAMANAN</h4>
+                    <p class="text-sm opacity-90">Mengutamakan keamanan data dan privasi dalam setiap implementasi teknologi</p>
+                </div>
+                <div class="glass p-8 text-center holographic glow-element">
+                    <div class="w-16 h-16 mx-auto mb-6 glass rounded-full flex items-center justify-center">
+                        <i class="fas fa-infinity text-2xl"></i>
+                    </div>
+                    <h4 class="orbitron text-xl font-bold mb-4">BERKELANJUTAN</h4>
+                    <p class="text-sm opacity-90">Membangun teknologi yang ramah lingkungan dan berkelanjutan untuk generasi mendatang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Services Section -->
+    <section id="services" class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <div class="jetbrains text-sm mb-4 text-gray-400">
+                    &gt; Services.initialize()
+                </div>
+                <h2 class="orbitron text-5xl md:text-7xl font-bold mb-8 text-hologram">
+                    LAYANAN KAMI
+                </h2>
+                <p class="text-xl max-w-4xl mx-auto opacity-90">
+                    Solusi teknologi futuristik yang dirancang khusus untuk mengoptimalkan 
+                    performa bisnis di era digital 5.0
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-10">
+                <div class="glass service-card p-10 text-center holographic scanner glow-element">
+                    <div class="w-20 h-20 mx-auto mb-8 glass rounded-full flex items-center justify-center animate-pulse3d">
+                        <i class="fas fa-brain text-3xl text-glow"></i>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; AI.neural_network</div>
+                    <h3 class="orbitron text-2xl font-bold mb-6">ARTIFICIAL INTELLIGENCE</h3>
+                    <p class="mb-6 leading-relaxed">
+                        Implementasi sistem AI tingkat enterprise dengan deep learning, 
+                        natural language processing, dan computer vision untuk otomasi cerdas
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-300 jetbrains">
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Neural Network Optimization</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Machine Learning Pipeline</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Predictive Analytics Engine</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Computer Vision System</div>
+                    </div>
+                    <div class="loading-bar mt-6"></div>
+                </div>
+
+                <div class="glass service-card p-10 text-center holographic scanner glow-element">
+                    <div class="w-20 h-20 mx-auto mb-8 glass rounded-full flex items-center justify-center animate-pulse3d" style="animation-delay: 0.5s;">
+                        <i class="fas fa-link text-3xl text-glow"></i>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; Blockchain.protocol</div>
+                    <h3 class="orbitron text-2xl font-bold mb-6">BLOCKCHAIN TECHNOLOGY</h3>
+                    <p class="mb-6 leading-relaxed">
+                        Solusi blockchain enterprise dengan smart contracts, DeFi protocols, 
+                        dan sistem keamanan kripto untuk transparansi dan trust
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-300 jetbrains">
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Smart Contract Development</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> DeFi Protocol Integration</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> NFT Marketplace Platform</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Crypto Security Audit</div>
+                    </div>
+                    <div class="loading-bar mt-6"></div>
+                </div>
+
+                <div class="glass service-card p-10 text-center holographic scanner glow-element">
+                    <div class="w-20 h-20 mx-auto mb-8 glass rounded-full flex items-center justify-center animate-pulse3d" style="animation-delay: 1s;">
+                        <i class="fas fa-atom text-3xl text-glow"></i>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; Quantum.computing</div>
+                    <h3 class="orbitron text-2xl font-bold mb-6">QUANTUM COMPUTING</h3>
+                    <p class="mb-6 leading-relaxed">
+                        Komputasi kuantum untuk pemecahan masalah kompleks dengan kecepatan 
+                        eksponensial dan algoritma optimasi canggih
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-300 jetbrains">
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Quantum Algorithm Design</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Quantum Cryptography</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Optimization Solutions</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Quantum Machine Learning</div>
+                    </div>
+                    <div class="loading-bar mt-6"></div>
+                </div>
+
+                <div class="glass service-card p-10 text-center holographic scanner glow-element">
+                    <div class="w-20 h-20 mx-auto mb-8 glass rounded-full flex items-center justify-center animate-pulse3d" style="animation-delay: 1.5s;">
+                        <i class="fas fa-cloud text-3xl text-glow"></i>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; Cloud.infrastructure</div>
+                    <h3 class="orbitron text-2xl font-bold mb-6">CLOUD SOLUTIONS</h3>
+                    <p class="mb-6 leading-relaxed">
+                        Infrastruktur cloud hybrid yang scalable dengan edge computing, 
+                        serverless architecture, dan multi-cloud orchestration
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-300 jetbrains">
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Multi-Cloud Architecture</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Serverless Computing</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Edge Computing Network</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Container Orchestration</div>
+                    </div>
+                    <div class="loading-bar mt-6"></div>
+                </div>
+
+                <div class="glass service-card p-10 text-center holographic scanner glow-element">
+                    <div class="w-20 h-20 mx-auto mb-8 glass rounded-full flex items-center justify-center animate-pulse3d" style="animation-delay: 2s;">
+                        <i class="fas fa-shield-alt text-3xl text-glow"></i>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; Security.protocol</div>
+                    <h3 class="orbitron text-2xl font-bold mb-6">CYBERSECURITY</h3>
+                    <p class="mb-6 leading-relaxed">
+                        Sistem keamanan berlapis dengan AI-powered threat detection, 
+                        zero-trust architecture, dan quantum encryption
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-300 jetbrains">
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> AI Threat Detection</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Zero Trust Security</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Quantum Encryption</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Penetration Testing</div>
+                    </div>
+                    <div class="loading-bar mt-6"></div>
+                </div>
+
+                <div class="glass service-card p-10 text-center holographic scanner glow-element">
+                    <div class="w-20 h-20 mx-auto mb-8 glass rounded-full flex items-center justify-center animate-pulse3d" style="animation-delay: 2.5s;">
+                        <i class="fas fa-vr-cardboard text-3xl text-glow"></i>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; Extended.reality</div>
+                    <h3 class="orbitron text-2xl font-bold mb-6">AR/VR/XR SOLUTIONS</h3>
+                    <p class="mb-6 leading-relaxed">
+                        Pengalaman immersive dengan teknologi extended reality, 
+                        metaverse integration, dan spatial computing
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-300 jetbrains">
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Metaverse Development</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Spatial Computing</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Virtual Training Systems</div>
+                        <div class="flex items-center"><span class="text-white mr-2">▸</span> Holographic Interfaces</div>
+                    </div>
+                    <div class="loading-bar mt-6"></div>
+                </div>
+            </div>
+
+            <!-- Technology Stack -->
+            <div class="mt-20 glass p-12 text-center">
+                <div class="jetbrains text-sm mb-4 text-gray-400">
+                    &gt; TechStack.current()
+                </div>
+                <h3 class="orbitron text-3xl font-bold mb-8 text-hologram">TEKNOLOGI YANG KAMI KUASAI</h3>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="glass p-6 glow-element">
+                        <i class="fab fa-python text-3xl mb-3"></i>
+                        <p class="jetbrains text-sm">Python / TensorFlow</p>
+                    </div>
+                    <div class="glass p-6 glow-element">
+                        <i class="fab fa-ethereum text-3xl mb-3"></i>
+                        <p class="jetbrains text-sm">Ethereum / Solidity</p>
+                    </div>
+                    <div class="glass p-6 glow-element">
+                        <i class="fas fa-database text-3xl mb-3"></i>
+                        <p class="jetbrains text-sm">Quantum / Qiskit</p>
+                    </div>
+                    <div class="glass p-6 glow-element">
+                        <i class="fab fa-aws text-3xl mb-3"></i>
+                        <p class="jetbrains text-sm">AWS / GCP / Azure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Portfolio Section -->
+    <section id="portfolio" class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <div class="jetbrains text-sm mb-4 text-gray-400">
+                    &gt; Portfolio.showcase()
+                </div>
+                <h2 class="orbitron text-5xl md:text-7xl font-bold mb-8 text-hologram">
+                    PORTFOLIO KAMI
+                </h2>
+                <p class="text-xl max-w-4xl mx-auto opacity-90">
+                    Showcase proyek-proyek revolusioner yang telah mengubah landscape teknologi digital
+                </p>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="glass portfolio-item p-8 glow-element">
+                    <div class="h-56 bg-gradient-to-br from-gray-800 via-gray-600 to-white rounded-xl mb-6 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                            <i class="fas fa-brain text-4xl text-white"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 glass px-3 py-1 rounded-full">
+                            <span class="jetbrains text-xs">AI/ML</span>
+                        </div>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; project.neural_optimizer</div>
+                    <h3 class="orbitron text-xl font-bold mb-3">NEURAL NETWORK OPTIMIZER</h3>
+                    <p class="text-sm text-gray-300 mb-4 leading-relaxed">
+                        Sistem optimasi neural network menggunakan algoritma genetika dan quantum computing 
+                        untuk meningkatkan performa model AI hingga 300%
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">TensorFlow</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">PyTorch</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">Quantum</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div class="jetbrains text-xs text-gray-400">2024.Q2</div>
+                        <button class="glass px-4 py-2 rounded-full text-xs hover:bg-white hover:text-black transition-all">
+                            VIEW CASE STUDY
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass portfolio-item p-8 glow-element">
+                    <div class="h-56 bg-gradient-to-br from-gray-900 via-gray-700 to-gray-500 rounded-xl mb-6 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                            <i class="fas fa-link text-4xl text-white"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 glass px-3 py-1 rounded-full">
+                            <span class="jetbrains text-xs">BLOCKCHAIN</span>
+                        </div>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; project.defi_protocol</div>
+                    <h3 class="orbitron text-xl font-bold mb-3">DEFI TRADING PROTOCOL</h3>
+                    <p class="text-sm text-gray-300 mb-4 leading-relaxed">
+                        Platform trading DeFi dengan automated market making, yield farming, 
+                        dan cross-chain bridge untuk likuiditas optimal
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">Solidity</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">Web3.js</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">DeFi</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div class="jetbrains text-xs text-gray-400">2024.Q1</div>
+                        <button class="glass px-4 py-2 rounded-full text-xs hover:bg-white hover:text-black transition-all">
+                            VIEW CASE STUDY
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass portfolio-item p-8 glow-element">
+                    <div class="h-56 bg-gradient-to-br from-gray-600 via-gray-800 to-black rounded-xl mb-6 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                            <i class="fas fa-atom text-4xl text-white"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 glass px-3 py-1 rounded-full">
+                            <span class="jetbrains text-xs">QUANTUM</span>
+                        </div>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; project.quantum_encryption</div>
+                    <h3 class="orbitron text-xl font-bold mb-3">QUANTUM ENCRYPTION SYSTEM</h3>
+                    <p class="text-sm text-gray-300 mb-4 leading-relaxed">
+                        Sistem enkripsi quantum dengan quantum key distribution dan 
+                        post-quantum cryptography untuk keamanan tingkat militer
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">Qiskit</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">IBM Quantum</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">Cryptography</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div class="jetbrains text-xs text-gray-400">2023.Q4</div>
+                        <button class="glass px-4 py-2 rounded-full text-xs hover:bg-white hover:text-black transition-all">
+                            VIEW CASE STUDY
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass portfolio-item p-8 glow-element">
+                    <div class="h-56 bg-gradient-to-br from-white via-gray-400 to-gray-800 rounded-xl mb-6 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+                            <i class="fas fa-vr-cardboard text-4xl text-white"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 glass px-3 py-1 rounded-full">
+                            <span class="jetbrains text-xs">XR</span>
+                        </div>
+                    </div>
+                    <div class="jetbrains text-xs mb-2 text-gray-400">&gt; project.metaverse_platform</div>
+                    <h3 class="orbitron text-xl font-bold mb-3">METAVERSE PLATFORM</h3>
+                    <p class="text-sm text-gray-300 mb-4 leading-relaxed">
+                        Platform metaverse enterprise dengan spatial computing, NFT integration, 
+                        dan virtual collaboration tools untuk remote working
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">Unity 3D</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">WebXR</span>
+                        <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">AR/VR</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div class="jetbrains text-xs text-gray-400">2024.Q3</div>
+                        <button class="glass px-4 py-2 rounded-full text-xs hover:bg-white hover:text-black transition-all">
+                            VIEW CASE STUDY
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Stats -->
+            <div class="mt-20 grid md:grid-cols-4 gap-8">
+                <div class="glass p-8 text-center glow-element">
+                    <div class="orbitron text-3xl font-bold mb-2">50M+</div>
+                    <div class="jetbrains text-sm text-gray-400">total.users_impacted</div>
+                </div>
+                <div class="glass p-8 text-center glow-element">
+                    <div class="orbitron text-3xl font-bold mb-2">99.9%</div>
+                    <div class="jetbrains text-sm text-gray-400">system.uptime</div>
+                </div>
+                <div class="glass p-8 text-center glow-element">
+                    <div class="orbitron text-3xl font-bold mb-2">500TB</div>
+                    <div class="jetbrains text-sm text-gray-400">data.processed_daily</div>
+                </div>
+                <div class="glass p-8 text-center glow-element">
+                    <div class="orbitron text-3xl font-bold mb-2">25+</div>
+                    <div class="jetbrains text-sm text-gray-400">countries.deployed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Timeline Section -->
+    <section class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <div class="jetbrains text-sm mb-4 text-gray-400">
+                    &gt; Timeline.history()
+                </div>
+                <h2 class="orbitron text-5xl md:text-7xl font-bold mb-8 text-hologram">
+                    PERJALANAN KAMI
+                </h2>
+                <p class="text-xl max-w-4xl mx-auto opacity-90">
+                    Milestone pencapaian dalam membangun ekosistem teknologi masa depan
+                </p>
+            </div>
+
+            <div class="max-w-5xl mx-auto timeline-container">
+                <div class="timeline-item">
+                    <div class="glass p-10 holographic glow-element">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="orbitron text-2xl font-bold text-glow">2020</div>
+                            <div class="jetbrains text-sm text-gray-400">genesis.block</div>
+                        </div>
+                        <h3 class="orbitron text-2xl font-bold mb-4">FOUNDING NEUROTECH</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Didirikan dengan visi revolusioner untuk menghadirkan teknologi masa depan ke Indonesia. 
+                            Tim founding terdiri dari 12 ahli teknologi dari berbagai belahan dunia.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">startup.phase</span>
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">team.12</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass p-10 holographic glow-element">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="orbitron text-2xl font-bold text-glow">2021</div>
+                            <div class="jetbrains text-sm text-gray-400">ai.research_lab</div>
+                        </div>
+                        <h3 class="orbitron text-2xl font-bold mb-4">AI RESEARCH LABORATORY</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Pembukaan laboratorium riset AI terbesar di Asia Tenggara dengan supercomputer 
+                            dan tim peneliti internasional. Kerjasama dengan 15 universitas top dunia.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">ai.lab</span>
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">research.team.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass p-10 holographic glow-element">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="orbitron text-2xl font-bold text-glow">2022</div>
+                            <div class="jetbrains text-sm text-gray-400">blockchain.division</div>
+                        </div>
+                        <h3 class="orbitron text-2xl font-bold mb-4">BLOCKCHAIN DIVISION</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Ekspansi ke teknologi blockchain dan cryptocurrency. Meluncurkan DeFi protocol 
+                            pertama di Indonesia dengan total value locked mencapai $100M.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">defi.protocol</span>
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">tvl.100m</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass p-10 holographic glow-element">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="orbitron text-2xl font-bold text-glow">2023</div>
+                            <div class="jetbrains text-sm text-gray-400">quantum.computing</div>
+                        </div>
+                        <h3 class="orbitron text-2xl font-bold mb-4">QUANTUM COMPUTING BREAKTHROUGH</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Kerjasama dengan IBM Quantum Network dan Google Quantum AI untuk riset komputasi kuantum. 
+                            Berhasil mengembangkan algoritma quantum machine learning pertama di Asia.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">quantum.algorithm</span>
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">ibm.partnership</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass p-10 holographic glow-element">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="orbitron text-2xl font-bold text-glow">2024</div>
+                            <div class="jetbrains text-sm text-gray-400">global.expansion</div>
+                        </div>
+                        <h3 class="orbitron text-2xl font-bold mb-4">GLOBAL EXPANSION</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Ekspansi ke 25 negara dengan 1000+ proyek completed dan valuasi perusahaan 
+                            mencapai $1B. Menjadi unicorn pertama Indonesia di bidang deep technology.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">unicorn.status</span>
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">global.presence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass p-10 holographic glow-element">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="orbitron text-2xl font-bold text-glow">2025</div>
+                            <div class="jetbrains text-sm text-gray-400">future.roadmap</div>
+                        </div>
+                        <h3 class="orbitron text-2xl font-bold mb-4">FUTURE VISION 2030</h3>
+                        <p class="mb-4 leading-relaxed">
+                            Roadmap pengembangan teknologi AGI (Artificial General Intelligence), 
+                            quantum internet, dan brain-computer interface untuk revolusi teknologi berikutnya.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">agi.development</span>
+                            <span class="px-3 py-1 text-xs bg-white bg-opacity-10 rounded-full jetbrains">quantum.internet</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Contact Section -->
+    <section id="contact" class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <div class="jetbrains text-sm mb-4 text-gray-400">
+                    &gt; Contact.initialize()
+                </div>
+                <h2 class="orbitron text-5xl md:text-7xl font-bold mb-8 text-hologram">
+                    HUBUNGI KAMI
+                </h2>
+                <p class="text-xl max-w-4xl mx-auto opacity-90">
+                    Mari berkolaborasi untuk mewujudkan visi teknologi masa depan yang revolusioner
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Contact Information -->
+                <div class="glass p-12 holographic scanner glow-element">
+                    <div class="jetbrains text-sm mb-6 text-gray-400">&gt; contact.info</div>
+                    <h3 class="orbitron text-3xl font-bold mb-8 text-glow">KONTAK INFORMASI</h3>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 glass rounded-full flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="jetbrains text-xs text-gray-400 mb-1">location.primary</div>
+                                <p class="text-lg">NeuroTech Digital Complex</p>
+                                <p class="text-sm text-gray-300">Cyber City Tower, Jakarta 12345</p>
+                                <p class="text-sm text-gray-300">Indonesia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 glass rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="jetbrains text-xs text-gray-400 mb-1">phone.primary</div>
+                                <p class="text-lg">+62 21 555-NEURO (63876)</p>
+                                <p class="text-sm text-gray-300">24/7 Technical Support</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 glass rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="jetbrains text-xs text-gray-400 mb-1">email.primary</div>
+                                <p class="text-lg">hello@neurotech.id</p>
+                                <p class="text-sm text-gray-300">partnerships@neurotech.id</p>
+                                <p class="text-sm text-gray-300">careers@neurotech.id</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 glass rounded-full flex items-center justify-center">
+                                <i class="fas fa-globe text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="jetbrains text-xs text-gray-400 mb-1">web.primary</div>
+                                <p class="text-lg">www.neurotech.id</p>
+                                <p class="text-sm text-gray-300">docs.neurotech.id</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12">
+                        <div class="jetbrains text-sm mb-4 text-gray-400">&gt; social.networks</div>
+                        <h4 class="orbitron font-bold mb-6 text-xl">IKUTI KAMI</h4>
+                        <div class="grid grid-cols-2 gap-4">
+                            <a href="#" class="glass p-4 text-center hover:bg-white hover:text-black transition-all duration-300 group glow-element">
+                                <i class="fab fa-linkedin text-2xl mb-2 group-hover:scale-110 transition-transform"></i>
+                                <p class="jetbrains text-xs">LinkedIn</p>
+                            </a>
+                            <a href="#" class="glass p-4 text-center hover:bg-white hover:text-black transition-all duration-300 group glow-element">
+                                <i class="fab fa-twitter text-2xl mb-2 group-hover:scale-110 transition-transform"></i>
+                                <p class="jetbrains text-xs">Twitter</p>
+                            </a>
+                            <a href="#" class="glass p-4 text-center hover:bg-white hover:text-black transition-all duration-300 group glow-element">
+                                <i class="fab fa-github text-2xl mb-2 group-hover:scale-110 transition-transform"></i>
+                                <p class="jetbrains text-xs">GitHub</p>
+                            </a>
+                            <a href="#" class="glass p-4 text-center hover:bg-white hover:text-black transition-all duration-300 group glow-element">
+                                <i class="fab fa-youtube text-2xl mb-2 group-hover:scale-110 transition-transform"></i>
+                                <p class="jetbrains text-xs">YouTube</p>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Office Hours -->
+                    <div class="mt-12">
+                        <div class="jetbrains text-sm mb-4 text-gray-400">&gt; office.hours</div>
+                        <h4 class="orbitron font-bold mb-6 text-xl">JAM OPERASIONAL</h4>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between items-center">
+                                <span>Senin - Jumat</span>
+                                <span class="jetbrains">08:00 - 22:00 WIB</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Sabtu</span>
+                                <span class="jetbrains">09:00 - 18:00 WIB</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Minggu</span>
+                                <span class="jetbrains">Emergency Only</span>
+                            </div>
+                            <div class="w-full h-px bg-white bg-opacity-20 my-4"></div>
+                            <div class="flex justify-between items-center font-bold">
+                                <span>Technical Support</span>
+                                <span class="jetbrains text-white">24/7/365</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass p-12 holographic scanner glow-element">
+                    <div class="jetbrains text-sm mb-6 text-gray-400">&gt; message.send()</div>
+                    <h3 class="orbitron text-3xl font-bold mb-8 text-glow">KIRIM PESAN</h3>
+                    
+                    <form class="space-y-6" id="contactForm">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="jetbrains text-sm text-gray-400 mb-2 block">firstName*</label>
+                                <input type="text" placeholder="Nama Depan" required
+                                       class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                            </div>
+                            <div>
+                                <label class="jetbrains text-sm text-gray-400 mb-2 block">lastName*</label>
+                                <input type="text" placeholder="Nama Belakang" required
+                                       class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="jetbrains text-sm text-gray-400 mb-2 block">email*</label>
+                                <input type="email" placeholder="email@domain.com" required
+                                       class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                            </div>
+                            <div>
+                                <label class="jetbrains text-sm text-gray-400 mb-2 block">phone</label>
+                                <input type="tel" placeholder="+62 XXX XXXX XXXX"
+                                       class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="jetbrains text-sm text-gray-400 mb-2 block">company</label>
+                            <input type="text" placeholder="Nama Perusahaan"
+                                   class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                        </div>
+
+                        <div>
+                            <label class="jetbrains text-sm text-gray-400 mb-2 block">service.type*</label>
+                            <select required class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                                <option value="">Pilih Layanan</option>
+                                <option value="ai">Artificial Intelligence</option>
+                                <option value="blockchain">Blockchain Technology</option>
+                                <option value="quantum">Quantum Computing</option>
+                                <option value="cloud">Cloud Solutions</option>
+                                <option value="security">Cybersecurity</option>
+                                <option value="xr">AR/VR/XR Solutions</option>
+                                <option value="custom">Custom Solution</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="jetbrains text-sm text-gray-400 mb-2 block">budget.range</label>
+                            <select class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm">
+                                <option value="">Budget Range (USD)</option>
+                                <option value="10k-50k">$10K - $50K</option>
+                                <option value="50k-100k">$50K - $100K</option>
+                                <option value="100k-500k">$100K - $500K</option>
+                                <option value="500k-1m">$500K - $1M</option>
+                                <option value="1m+">$1M+</option>
+                                <option value="discuss">Discuss Privately</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="jetbrains text-sm text-gray-400 mb-2 block">message*</label>
+                            <textarea rows="6" placeholder="Deskripsikan kebutuhan teknologi Anda..." required
+                                      class="w-full p-4 rounded-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none transition-all duration-300 backdrop-filter backdrop-blur-sm resize-none"></textarea>
+                        </div>
+
+                        <div class="flex items-center space-x-3">
+                            <input type="checkbox" id="privacy" required class="w-4 h-4 rounded">
+                            <label for="privacy" class="text-sm text-gray-300">
+                                Saya setuju dengan <a href="#" class="text-white hover:text-glow">Privacy Policy</a> dan <a href="#" class="text-white hover:text-glow">Terms of Service</a>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-futuristic w-full group text-lg py-4">
+                            <i class="fas fa-paper-plane mr-3 group-hover:animate-pulse"></i>
+                            <span class="submit-text">KIRIM PESAN</span>
+                        </button>
+
+                        <div class="text-center">
+                            <p class="jetbrains text-xs text-gray-400">
+                                Response time: &lt; 2 hours | Encrypted communication
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Quick Contact Options -->
+            <div class="mt-20 grid md:grid-cols-3 gap-8">
+                <div class="glass p-8 text-center glow-element group hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 mx-auto mb-6 glass rounded-full flex items-center justify-center">
+                        <i class="fas fa-comments text-2xl group-hover:animate-pulse"></i>
+                    </div>
+                    <h4 class="orbitron font-bold mb-4">LIVE CHAT</h4>
+                    <p class="text-sm text-gray-300 mb-4">Chat langsung dengan technical advisor kami</p>
+                    <button class="glass px-6 py-2 rounded-full text-sm hover:bg-white hover:text-black transition-all">
+                        START CHAT
                     </button>
-                    <button class="btn btn-secondary glass-btn">
-                        <span>Pelajari Lebih</span>
-                        <i class="fas fa-play"></i>
+                </div>
+
+                <div class="glass p-8 text-center glow-element group hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 mx-auto mb-6 glass rounded-full flex items-center justify-center">
+                        <i class="fas fa-video text-2xl group-hover:animate-pulse"></i>
+                    </div>
+                    <h4 class="orbitron font-bold mb-4">VIDEO CALL</h4>
+                    <p class="text-sm text-gray-300 mb-4">Konsultasi langsung via video conference</p>
+                    <button class="glass px-6 py-2 rounded-full text-sm hover:bg-white hover:text-black transition-all">
+                        SCHEDULE CALL
+                    </button>
+                </div>
+
+                <div class="glass p-8 text-center glow-element group hover:scale-105 transition-transform">
+                    <div class="w-16 h-16 mx-auto mb-6 glass rounded-full flex items-center justify-center">
+                        <i class="fas fa-calendar text-2xl group-hover:animate-pulse"></i>
+                    </div>
+                    <h4 class="orbitron font-bold mb-4">BOOK DEMO</h4>
+                    <p class="text-sm text-gray-300 mb-4">Demo eksklusif teknologi kami</p>
+                    <button class="glass px-6 py-2 rounded-full text-sm hover:bg-white hover:text-black transition-all">
+                        BOOK NOW
                     </button>
                 </div>
             </div>
-            <div class="hero-visual">
-                <div class="floating-cube"></div>
-                <div class="hologram-ring"></div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
-            <span>Scroll untuk eksplorasi</span>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Tentang Kami</span>
-                <h2 class="section-title">Inovasi Tanpa Batas</h2>
-                <p class="section-subtitle">Kami adalah perusahaan teknologi yang berdedikasi untuk menciptakan solusi masa depan</p>
-            </div>
-            <div class="about-content">
-                <div class="about-card glass-card">
-                    <div class="card-icon">
-                        <i class="fas fa-brain"></i>
+    <!-- Enhanced Footer -->
+    <footer class="py-20 border-t border-white border-opacity-10 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-5 md:grid-cols-2 gap-12">
+                <div class="lg:col-span-2">
+                    <div class="orbitron text-3xl font-black text-hologram mb-6">
+                        <span class="jetbrains">&lt;</span>NeuroTech<span class="jetbrains">/&gt;</span>
                     </div>
-                    <h3>Artificial Intelligence</h3>
-                    <p>Mengembangkan sistem AI yang dapat memprediksi, menganalisis, dan mengotomatisasi proses bisnis untuk meningkatkan efisiensi.</p>
-                    <div class="card-stats">
-                        <span class="stat">95% Akurasi</span>
-                        <span class="stat">1000+ Model</span>
-                    </div>
-                </div>
-                <div class="about-card glass-card">
-                    <div class="card-icon">
-                        <i class="fas fa-network-wired"></i>
-                    </div>
-                    <h3>Internet of Things</h3>
-                    <p>Menghubungkan perangkat dan sistem untuk menciptakan ekosistem cerdas yang terintegrasi dan responsif.</p>
-                    <div class="card-stats">
-                        <span class="stat">10M+ Devices</span>
-                        <span class="stat">Real-time</span>
+                    <p class="text-gray-300 mb-8 leading-relaxed max-w-md">
+                        Pelopor teknologi masa depan yang mengintegrasikan AI, Blockchain, dan Quantum Computing 
+                        untuk transformasi digital berkelanjutan.
+                    </p>
+                    <div class="jetbrains text-sm text-gray-400 mb-4">&gt; follow.social_networks</div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white hover:text-black transition-all group">
+                            <i class="fab fa-linkedin group-hover:scale-110 transition-transform"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white hover:text-black transition-all group">
+                            <i class="fab fa-twitter group-hover:scale-110 transition-transform"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white hover:text-black transition-all group">
+                            <i class="fab fa-github group-hover:scale-110 transition-transform"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white hover:text-black transition-all group">
+                            <i class="fab fa-youtube group-hover:scale-110 transition-transform"></i>
+                        </a>
                     </div>
                 </div>
-                <div class="about-card glass-card">
-                    <div class="card-icon">
-                        <i class="fas fa-cubes"></i>
-                    </div>
-                    <h3>Blockchain Technology</h3>
-                    <p>Membangun infrastruktur terdesentralisasi yang aman dan transparan untuk berbagai aplikasi enterprise.</p>
-                    <div class="card-stats">
-                        <span class="stat">100% Secure</span>
-                        <span class="stat">Decentralized</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Layanan Kami</span>
-                <h2 class="section-title">Solusi Komprehensif</h2>
-            </div>
-            <div class="services-grid">
-                <div class="service-item glass-card">
-                    <div class="service-number">01</div>
-                    <h3>Digital Transformation</h3>
-                    <p>Transformasi digital menyeluruh untuk mengoptimalkan operasional bisnis dengan teknologi terdepan.</p>
-                    <ul>
-                        <li>Cloud Migration</li>
-                        <li>Process Automation</li>
-                        <li>Digital Strategy</li>
+                
+                <div>
+                    <div class="jetbrains text-sm text-gray-400 mb-4">&gt; services.list</div>
+                    <h4 class="orbitron font-bold mb-6 text-lg">LAYANAN</h4>
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Artificial Intelligence</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Blockchain Technology</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Quantum Computing</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Cloud Solutions</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Cybersecurity</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">AR/VR Solutions</a></li>
                     </ul>
                 </div>
-                <div class="service-item glass-card">
-                    <div class="service-number">02</div>
-                    <h3>Custom Software Development</h3>
-                    <p>Pengembangan perangkat lunak khusus sesuai kebutuhan spesifik perusahaan Anda.</p>
-                    <ul>
-                        <li>Web Applications</li>
-                        <li>Mobile Apps</li>
-                        <li>Enterprise Software</li>
+                
+                <div>
+                    <div class="jetbrains text-sm text-gray-400 mb-4">&gt; company.info</div>
+                    <h4 class="orbitron font-bold mb-6 text-lg">PERUSAHAAN</h4>
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Tim Leadership</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Karir</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Press Release</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Research Papers</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Investor Relations</a></li>
                     </ul>
                 </div>
-                <div class="service-item glass-card">
-                    <div class="service-number">03</div>
-                    <h3>AI & Machine Learning</h3>
-                    <p>Implementasi solusi AI dan ML untuk analisis data dan otomatisasi proses bisnis.</p>
-                    <ul>
-                        <li>Predictive Analytics</li>
-                        <li>Computer Vision</li>
-                        <li>Natural Language Processing</li>
-                    </ul>
-                </div>
-                <div class="service-item glass-card">
-                    <div class="service-number">04</div>
-                    <h3>Cybersecurity Solutions</h3>
-                    <p>Perlindungan komprehensif terhadap ancaman siber dengan teknologi keamanan terdepan.</p>
-                    <ul>
-                        <li>Threat Detection</li>
-                        <li>Security Audit</li>
-                        <li>Incident Response</li>
+                
+                <div>
+                    <div class="jetbrains text-sm text-gray-400 mb-4">&gt; support.resources</div>
+                    <h4 class="orbitron font-bold mb-6 text-lg">SUPPORT</h4>
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">API Reference</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Developer Portal</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Community Forum</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Status Page</a></li>
+                        <li><a href="#" class="hover:text-white hover:text-glow transition-all">Security Portal</a></li>
                     </ul>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Technology Section -->
-    <section id="technology" class="technology">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Teknologi</span>
-                <h2 class="section-title">Tech Stack Terdepan</h2>
-            </div>
-            <div class="tech-showcase">
-                <div class="tech-category">
-                    <h3>Frontend Technologies</h3>
-                    <div class="tech-items">
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-react"></i>
-                            <span>React.js</span>
-                        </div>
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-vuejs"></i>
-                            <span>Vue.js</span>
-                        </div>
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-angular"></i>
-                            <span>Angular</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="tech-category">
-                    <h3>Backend Technologies</h3>
-                    <div class="tech-items">
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-node-js"></i>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="tech-item glass-card">
-                            <i class="fas fa-server"></i>
-                            <span>GraphQL</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="tech-category">
-                    <h3>Cloud & DevOps</h3>
-                    <div class="tech-items">
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-aws"></i>
-                            <span>AWS</span>
-                        </div>
-                        <div class="tech-item glass-card">
-                            <i class="fab fa-docker"></i>
-                            <span>Docker</span>
-                        </div>
-                        <div class="tech-item glass-card">
-                            <i class="fas fa-infinity"></i>
-                            <span>Kubernetes</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Team Section -->
-    <section id="team" class="team">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Tim Kami</span>
-                <h2 class="section-title">Visioner Teknologi</h2>
-            </div>
-            <div class="team-grid">
-                <div class="team-member glass-card">
-                    <div class="member-avatar">
-                        <div class="avatar-placeholder">
-                            <i class="fas fa-user"></i>
-                        </div>
-                    </div>
-                    <h3>Dr. Alex Johnson</h3>
-                    <p class="member-role">Chief Technology Officer</p>
-                    <p class="member-bio">Expert dalam AI dan Machine Learning dengan pengalaman 15+ tahun di industri teknologi.</p>
-                    <div class="member-social">
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="team-member glass-card">
-                    <div class="member-avatar">
-                        <div class="avatar-placeholder">
-                            <i class="fas fa-user"></i>
-                        </div>
-                    </div>
-                    <h3>Sarah Chen</h3>
-                    <p class="member-role">Lead Data Scientist</p>
-                    <p class="member-bio">Spesialis dalam analisis data dan pengembangan algoritma prediktif untuk berbagai industri.</p>
-                    <div class="member-social">
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="team-member glass-card">
-                    <div class="member-avatar">
-                        <div class="avatar-placeholder">
-                            <i class="fas fa-user"></i>
-                        </div>
-                    </div>
-                    <h3>Michael Rodriguez</h3>
-                    <p class="member-role">Blockchain Architect</p>
-                    <p class="member-bio">Pioneer dalam teknologi blockchain dan cryptocurrency dengan track record implementasi enterprise.</p>
-                    <div class="member-social">
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="stats">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item glass-card">
-                    <div class="stat-number" data-target="500">0</div>
-                    <div class="stat-label">Proyek Selesai</div>
-                </div>
-                <div class="stat-item glass-card">
-                    <div class="stat-number" data-target="150">0</div>
-                    <div class="stat-label">Klien Puas</div>
-                </div>
-                <div class="stat-item glass-card">
-                    <div class="stat-number" data-target="50">0</div>
-                    <div class="stat-label">Expert Team</div>
-                </div>
-                <div class="stat-item glass-card">
-                    <div class="stat-number" data-target="99">0</div>
-                    <div class="stat-label">Uptime %</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Hubungi Kami</span>
-                <h2 class="section-title">Mari Berkolaborasi</h2>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item glass-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Alamat</h3>
-                        <p>Jl. Teknologi Masa Depan No. 123<br>Jakarta Selatan, Indonesia</p>
-                    </div>
-                    <div class="contact-item glass-card">
-                        <i class="fas fa-phone"></i>
-                        <h3>Telepon</h3>
-                        <p>+62 21 1234 5678</p>
-                    </div>
-                    <div class="contact-item glass-card">
-                        <i class="fas fa-envelope"></i>
-                        <h3>Email</h3>
-                        <p>info@nexustech.com</p>
-                    </div>
-                </div>
-                <form class="contact-form glass-card">
-                    <div class="form-group">
-                        <input type="text" placeholder="Nama Lengkap" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" placeholder="Subjek" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Pesan Anda" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary glass-btn">
-                        <span>Kirim Pesan</span>
-                        <i class="fas fa-paper-plane"></i>
+            
+            <!-- Newsletter Signup -->
+            <div class="mt-16 glass p-10 text-center">
+                <div class="jetbrains text-sm text-gray-400 mb-4">&gt; newsletter.subscribe</div>
+                <h3 class="orbitron text-2xl font-bold mb-4 text-hologram">TECH INSIGHTS NEWSLETTER</h3>
+                <p class="text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Dapatkan update terbaru tentang perkembangan teknologi AI, Blockchain, dan Quantum Computing
+                </p>
+                <div class="flex max-w-md mx-auto">
+                    <input type="email" placeholder="your.email@domain.com" 
+                           class="flex-1 p-4 rounded-l-xl bg-black bg-opacity-30 border border-white border-opacity-20 focus:border-white focus:border-opacity-50 focus:outline-none">
+                    <button class="btn-futuristic rounded-l-none px-8">
+                        SUBSCRIBE
                     </button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <i class="fas fa-atom"></i>
-                    <span>NEXUS TECH</span>
-                </div>
-                <div class="footer-links">
-                    <a href="#home">Beranda</a>
-                    <a href="#about">Tentang</a>
-                    <a href="#services">Layanan</a>
-                    <a href="#contact">Kontak</a>
-                </div>
-                <div class="footer-social">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 NEXUS TECH. All rights reserved. Membangun masa depan dengan teknologi.</p>
+            
+            <!-- Footer Bottom -->
+            <div class="border-t border-white border-opacity-10 mt-16 pt-12">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="jetbrains text-sm text-gray-400 mb-4 md:mb-0">
+                        © 2024 NeuroTech. All rights reserved. | Designed for the Future Generation
+                    </div>
+                    <div class="flex space-x-8 text-sm text-gray-300">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">GDPR Compliance</a>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-8">
+                    <div class="jetbrains text-xs text-gray-500">
+                        system.status: <span class="text-green-400">OPERATIONAL</span> | 
+                        uptime: <span class="text-white">99.99%</span> | 
+                        version: <span class="text-white">v2024.08</span>
+                    </div>
+                </div>
             </div>
         </div>
     </footer>
 
-    <style>
-    /* Reset & Base Styles */
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
-
-    :root {
-        --primary-color: #00ffff;
-        --secondary-color: #ff00ff;
-        --accent-color: #ffff00;
-        --bg-primary: #0a0a0a;
-        --bg-secondary: #1a1a1a;
-        --text-primary: #ffffff;
-        --text-secondary: #cccccc;
-        --glass-bg: rgba(255, 255, 255, 0.05);
-        --glass-border: rgba(255, 255, 255, 0.1);
-        --shadow: rgba(0, 0, 0, 0.3);
-    }
-
-    .light-mode {
-        --bg-primary: #f8f9fa;
-        --bg-secondary: #ffffff;
-        --text-primary: #1a1a1a;
-        --text-secondary: #666666;
-        --glass-bg: rgba(0, 0, 0, 0.05);
-        --glass-border: rgba(0, 0, 0, 0.1);
-        --shadow: rgba(0, 0, 0, 0.1);
-    }
-
-    body {
-        font-family: 'Exo 2', sans-serif;
-        background: var(--bg-primary);
-        color: var(--text-primary);
-        overflow-x: hidden;
-        line-height: 1.6;
-        transition: all 0.3s ease;
-    }
-
-    .container {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 2rem;
-    }
-
-    /* Video Background */
-    .video-bg {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        z-index: -2;
-        opacity: 0.3;
-    }
-
-    /* Glass Effect */
-    .glass-effect, .glass-card, .glass-btn {
-        background: var(--glass-bg);
-        backdrop-filter: blur(20px);
-        border: 1px solid var(--glass-border);
-        border-radius: 15px;
-        transition: all 0.3s ease;
-    }
-
-    .glass-card:hover, .glass-btn:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 15px 35px var(--shadow);
-        border-color: var(--primary-color);
-    }
-
-    /* Navigation */
-    .navbar {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        padding: 1rem 0;
-        transition: all 0.3s ease;
-    }
-
-    .nav-container {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 2rem;
-    }
-
-    .nav-logo {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        font-family: 'Orbitron', monospace;
-        font-weight: 900;
-        font-size: 1.5rem;
-        color: var(--primary-color);
-    }
-
-    .nav-menu {
-        display: flex;
-        list-style: none;
-        gap: 2rem;
-    }
-
-    .nav-link {
-        color: var(--text-primary);
-        text-decoration: none;
-        font-weight: 500;
-        transition: all 0.3s ease;
-        position: relative;
-    }
-
-    .nav-link::after {
-        content: '';
-        position: absolute;
-        bottom: -5px;
-        left: 0;
-        width: 0;
-        height: 2px;
-        background: var(--primary-color);
-        transition: width 0.3s ease;
-    }
-
-    .nav-link:hover::after {
-        width: 100%;
-    }
-
-    .nav-controls {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    .theme-toggle {
-        background: var(--glass-bg);
-        border: 1px solid var(--glass-border);
-        border-radius: 50%;
-        width: 45px;
-        height: 45px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--text-primary);
-        cursor: pointer;
-        transition: all 0.3s ease;
-    }
-
-    .theme-toggle:hover {
-        color: var(--primary-color);
-        transform: rotate(180deg);
-    }
-
-    .hamburger {
-        display: none;
-        flex-direction: column;
-        cursor: pointer;
-        gap: 3px;
-    }
-
-    .hamburger span {
-        width: 25px;
-        height: 3px;
-        background: var(--text-primary);
-        transition: all 0.3s ease;
-    }
-
-    /* Hero Section */
-    .hero {
-        height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .hero-particles {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="10" cy="10" r="1" fill="%2300ffff" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/></circle><circle cx="30" cy="20" r="1" fill="%23ff00ff" opacity="0.3"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="3s" repeatCount="indefinite"/></circle><circle cx="60" cy="30" r="1" fill="%23ffff00" opacity="0.4"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/></circle></svg>') repeat;
-        animation: float 20s linear infinite;
-    }
-
-    @keyframes float {
-        0% { transform: translateY(0) translateX(0); }
-        50% { transform: translateY(-20px) translateX(10px); }
-        100% { transform: translateY(0) translateX(0); }
-    }
-
-    .hero-content {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 4rem;
-        align-items: center;
-        max-width: 1200px;
-        padding: 0 2rem;
-    }
-
-    .hero-title {
-        font-family: 'Orbitron', monospace;
-        font-size: 4rem;
-        font-weight: 900;
-        line-height: 1.2;
-        margin-bottom: 1rem;
-    }
-
-    .glitch {
-        position: relative;
-        display: inline-block;
-        animation: glitch 2s infinite;
-    }
-
-    .glitch::before,
-    .glitch::after {
-        content: attr(data-text);
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-    }
-
-    .glitch::before {
-        animation: glitch-1 0.5s infinite;
-        color: var(--primary-color);
-        z-index: -1;
-    }
-
-    .glitch::after {
-        animation: glitch-2 0.5s infinite;
-        color: var(--secondary-color);
-        z-index: -2;
-    }
-
-    @keyframes glitch {
-        0%, 100% { transform: translate(0); }
-        20% { transform: translate(-2px, 2px); }
-        40% { transform: translate(-2px, -2px); }
-        60% { transform: translate(2px, 2px); }
-        80% { transform: translate(2px, -2px); }
-    }
-
-    @keyframes glitch-1 {
-        0%, 100% { transform: translate(0); }
-        20% { transform: translate(2px, -2px); }
-        40% { transform: translate(-2px, 2px); }
-        60% { transform: translate(-2px, -2px); }
-        80% { transform: translate(2px, 2px); }
-    }
-
-    @keyframes glitch-2 {
-        0%, 100% { transform: translate(0); }
-        20% { transform: translate(-2px, 2px); }
-        40% { transform: translate(2px, -2px); }
-        60% { transform: translate(2px, 2px); }
-        80% { transform: translate(-2px, -2px); }
-    }
-
-    .highlight {
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.7; }
-    }
-
-    .hero-subtitle {
-        font-size: 1.2rem;
-        color: var(--text-secondary);
-        margin-bottom: 2rem;
-        line-height: 1.6;
-    }
-
-    .hero-buttons {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-    }
-
-    .btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        padding: 1rem 2rem;
-        border: none;
-        border-radius: 50px;
-        font-size: 1rem;
-        font-weight: 600;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .btn-primary {
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        color: var(--bg-primary);
-    }
-
-    .btn-secondary {
-        background: transparent;
-        color: var(--text-primary);
-        border: 2px solid var(--primary-color);
-    }
-
-    .btn::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: -100%;
-        width: 100%;
-        height: 100%;
-        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
-        transition: left 0.5s;
-    }
-
-    .btn:hover::before {
-        left: 100%;
-    }
-
-    .hero-visual {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        position: relative;
-        height: 400px;
-    }
-
-    .floating-cube {
-        width: 150px;
-        height: 150px;
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        border-radius: 20px;
-        animation: float-cube 6s ease-in-out infinite;
-        position: relative;
-        opacity: 0.8;
-    }
-
-    @keyframes float-cube {
-        0%, 100% { transform: rotateX(0deg) rotateY(0deg) translateY(0px); }
-        50% { transform: rotateX(180deg) rotateY(180deg) translateY(-20px); }
-    }
-
-    .hologram-ring {
-        position: absolute;
-        width: 300px;
-        height: 300px;
-        border: 2px solid var(--primary-color);
-        border-radius: 50%;
-        opacity: 0.3;
-        animation: spin 10s linear infinite;
-    }
-
-    .hologram-ring::before {
-        content: '';
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 80%;
-        height: 80%;
-        border: 1px solid var(--secondary-color);
-        border-radius: 50%;
-        animation: spin-reverse 8s linear infinite;
-    }
-
-    @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-    }
-
-    @keyframes spin-reverse {
-        0% { transform: rotate(360deg); }
-        100% { transform: rotate(0deg); }
-    }
-
-    .scroll-indicator {
-        position: absolute;
-        bottom: 2rem;
-        left: 50%;
-        transform: translateX(-50%);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0.5rem;
-        color: var(--text-secondary);
-        animation: bounce 2s infinite;
-    }
-
-    .scroll-arrow {
-        width: 20px;
-        height: 20px;
-        border-right: 2px solid var(--primary-color);
-        border-bottom: 2px solid var(--primary-color);
-        transform: rotate(45deg);
-    }
-
-    @keyframes bounce {
-        0%, 100% { transform: translateX(-50%) translateY(0); }
-        50% { transform: translateX(-50%) translateY(10px); }
-    }
-
-    /* Section Styles */
-    section {
-        padding: 6rem 0;
-        position: relative;
-    }
-
-    .section-header {
-        text-align: center;
-        margin-bottom: 4rem;
-    }
-
-    .section-tag {
-        display: inline-block;
-        padding: 0.5rem 1rem;
-        background: var(--glass-bg);
-        border: 1px solid var(--glass-border);
-        border-radius: 25px;
-        color: var(--primary-color);
-        font-size: 0.9rem;
-        font-weight: 600;
-        margin-bottom: 1rem;
-    }
-
-    .section-title {
-        font-family: 'Orbitron', monospace;
-        font-size: 3rem;
-        font-weight: 700;
-        margin-bottom: 1rem;
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-
-    .section-subtitle {
-        font-size: 1.1rem;
-        color: var(--text-secondary);
-        max-width: 600px;
-        margin: 0 auto;
-    }
-
-    /* About Section */
-    .about-content {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-        gap: 2rem;
-    }
-
-    .about-card {
-        padding: 2rem;
-        text-align: center;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .about-card::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: -100%;
-        width: 100%;
-        height: 2px;
-        background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-        transition: left 0.5s ease;
-    }
-
-    .about-card:hover::before {
-        left: 0;
-    }
-
-    .card-icon {
-        width: 80px;
-        height: 80px;
-        margin: 0 auto 1rem;
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 2rem;
-        color: var(--bg-primary);
-        animation: pulse-icon 3s infinite;
-    }
-
-    @keyframes pulse-icon {
-        0%, 100% { transform: scale(1); }
-        50% { transform: scale(1.1); }
-    }
-
-    .about-card h3 {
-        font-size: 1.5rem;
-        margin-bottom: 1rem;
-        color: var(--text-primary);
-    }
-
-    .about-card p {
-        color: var(--text-secondary);
-        margin-bottom: 1.5rem;
-    }
-
-    .card-stats {
-        display: flex;
-        justify-content: space-around;
-        gap: 1rem;
-    }
-
-    .stat {
-        padding: 0.5rem 1rem;
-        background: var(--glass-bg);
-        border-radius: 20px;
-        border: 1px solid var(--glass-border);
-        font-size: 0.9rem;
-        font-weight: 600;
-        color: var(--primary-color);
-    }
-
-    /* Services Section */
-    .services {
-        background: var(--bg-secondary);
-    }
-
-    .services-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 2rem;
-    }
-
-    .service-item {
-        padding: 2rem;
-        position: relative;
-        border-radius: 20px;
-    }
-
-    .service-number {
-        position: absolute;
-        top: -10px;
-        right: -10px;
-        width: 50px;
-        height: 50px;
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-weight: 900;
-        font-size: 1.2rem;
-        color: var(--bg-primary);
-    }
-
-    .service-item h3 {
-        font-size: 1.4rem;
-        margin-bottom: 1rem;
-        color: var(--text-primary);
-    }
-
-    .service-item p {
-        color: var(--text-secondary);
-        margin-bottom: 1.5rem;
-    }
-
-    .service-item ul {
-        list-style: none;
-    }
-
-    .service-item li {
-        padding: 0.5rem 0;
-        color: var(--text-secondary);
-        position: relative;
-        padding-left: 1.5rem;
-    }
-
-    .service-item li::before {
-        content: '▶';
-        position: absolute;
-        left: 0;
-        color: var(--primary-color);
-        font-size: 0.8rem;
-    }
-
-    /* Technology Section */
-    .tech-showcase {
-        display: grid;
-        gap: 3rem;
-    }
-
-    .tech-category h3 {
-        font-size: 1.5rem;
-        margin-bottom: 1.5rem;
-        text-align: center;
-        color: var(--text-primary);
-    }
-
-    .tech-items {
-        display: flex;
-        justify-content: center;
-        gap: 1.5rem;
-        flex-wrap: wrap;
-    }
-
-    .tech-item {
-        padding: 1.5rem;
-        text-align: center;
-        min-width: 150px;
-        transition: all 0.3s ease;
-    }
-
-    .tech-item i {
-        font-size: 2.5rem;
-        color: var(--primary-color);
-        margin-bottom: 1rem;
-        display: block;
-    }
-
-    .tech-item span {
-        font-weight: 600;
-        color: var(--text-primary);
-    }
-
-    .tech-item:hover {
-        transform: translateY(-10px) rotateY(15deg);
-    }
-
-    /* Team Section */
-    .team {
-        background: var(--bg-secondary);
-    }
-
-    .team-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 2rem;
-    }
-
-    .team-member {
-        padding: 2rem;
-        text-align: center;
-    }
-
-    .member-avatar {
-        width: 120px;
-        height: 120px;
-        margin: 0 auto 1.5rem;
-        position: relative;
-    }
-
-    .avatar-placeholder {
-        width: 100%;
-        height: 100%;
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 3rem;
-        color: var(--bg-primary);
-        position: relative;
-        overflow: hidden;
-    }
-
-    .avatar-placeholder::before {
-        content: '';
-        position: absolute;
-        top: -50%;
-        left: -50%;
-        width: 200%;
-        height: 200%;
-        background: conic-gradient(transparent, var(--primary-color), transparent);
-        animation: rotate-border 3s linear infinite;
-        opacity: 0.7;
-    }
-
-    @keyframes rotate-border {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-    }
-
-    .team-member h3 {
-        font-size: 1.4rem;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .member-role {
-        color: var(--primary-color);
-        font-weight: 600;
-        margin-bottom: 1rem;
-    }
-
-    .member-bio {
-        color: var(--text-secondary);
-        margin-bottom: 1.5rem;
-        font-size: 0.95rem;
-    }
-
-    .member-social {
-        display: flex;
-        justify-content: center;
-        gap: 1rem;
-    }
-
-    .member-social a {
-        width: 40px;
-        height: 40px;
-        background: var(--glass-bg);
-        border: 1px solid var(--glass-border);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--text-primary);
-        text-decoration: none;
-        transition: all 0.3s ease;
-    }
-
-    .member-social a:hover {
-        color: var(--primary-color);
-        transform: translateY(-3px);
-    }
-
-    /* Stats Section */
-    .stats {
-        padding: 4rem 0;
-    }
-
-    .stats-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 2rem;
-    }
-
-    .stat-item {
-        padding: 2rem;
-        text-align: center;
-    }
-
-    .stat-number {
-        font-family: 'Orbitron', monospace;
-        font-size: 3rem;
-        font-weight: 900;
-        color: var(--primary-color);
-        margin-bottom: 0.5rem;
-    }
-
-    .stat-label {
-        color: var(--text-secondary);
-        font-weight: 600;
-    }
-
-    /* Contact Section */
-    .contact {
-        background: var(--bg-secondary);
-    }
-
-    .contact-content {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 4rem;
-    }
-
-    .contact-info {
-        display: flex;
-        flex-direction: column;
-        gap: 1.5rem;
-    }
-
-    .contact-item {
-        padding: 1.5rem;
-        display: flex;
-        align-items: flex-start;
-        gap: 1rem;
-    }
-
-    .contact-item i {
-        font-size: 1.5rem;
-        color: var(--primary-color);
-        margin-top: 0.25rem;
-    }
-
-    .contact-item h3 {
-        font-size: 1.2rem;
-        margin-bottom: 0.5rem;
-        color: var(--text-primary);
-    }
-
-    .contact-item p {
-        color: var(--text-secondary);
-        margin: 0;
-    }
-
-    .contact-form {
-        padding: 2rem;
-    }
-
-    .form-group {
-        margin-bottom: 1.5rem;
-    }
-
-    .form-group input,
-    .form-group textarea {
-        width: 100%;
-        padding: 1rem;
-        background: var(--glass-bg);
-        border: 1px solid var(--glass-border);
-        border-radius: 10px;
-        color: var(--text-primary);
-        font-size: 1rem;
-        transition: all 0.3s ease;
-    }
-
-    .form-group input:focus,
-    .form-group textarea:focus {
-        outline: none;
-        border-color: var(--primary-color);
-        box-shadow: 0 0 0 3px rgba(0, 255, 255, 0.1);
-    }
-
-    .form-group input::placeholder,
-    .form-group textarea::placeholder {
-        color: var(--text-secondary);
-    }
-
-    /* Footer */
-    .footer {
-        background: var(--bg-primary);
-        padding: 3rem 0 1rem;
-        border-top: 1px solid var(--glass-border);
-    }
-
-    .footer-content {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 2rem;
-        flex-wrap: wrap;
-        gap: 2rem;
-    }
-
-    .footer-logo {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        font-family: 'Orbitron', monospace;
-        font-weight: 900;
-        font-size: 1.5rem;
-        color: var(--primary-color);
-    }
-
-    .footer-links {
-        display: flex;
-        gap: 2rem;
-        flex-wrap: wrap;
-    }
-
-    .footer-links a {
-        color: var(--text-secondary);
-        text-decoration: none;
-        transition: color 0.3s ease;
-    }
-
-    .footer-links a:hover {
-        color: var(--primary-color);
-    }
-
-    .footer-social {
-        display: flex;
-        gap: 1rem;
-    }
-
-    .footer-social a {
-        width: 45px;
-        height: 45px;
-        background: var(--glass-bg);
-        border: 1px solid var(--glass-border);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--text-primary);
-        text-decoration: none;
-        transition: all 0.3s ease;
-    }
-
-    .footer-social a:hover {
-        color: var(--primary-color);
-        transform: translateY(-3px);
-    }
-
-    .footer-bottom {
-        text-align: center;
-        padding-top: 2rem;
-        border-top: 1px solid var(--glass-border);
-        color: var(--text-secondary);
-    }
-
-    /* Responsive Design */
-    @media (max-width: 768px) {
-        .nav-menu {
-            position: fixed;
-            top: 80px;
-            left: -100%;
-            width: 100%;
-            height: calc(100vh - 80px);
-            background: var(--glass-bg);
-            backdrop-filter: blur(20px);
-            flex-direction: column;
-            justify-content: flex-start;
-            align-items: center;
-            padding: 2rem;
-            transition: left 0.3s ease;
-        }
-
-        .nav-menu.active {
-            left: 0;
-        }
-
-        .hamburger {
-            display: flex;
-        }
-
-        .hamburger.active span:nth-child(1) {
-            transform: rotate(45deg) translate(5px, 5px);
-        }
-
-        .hamburger.active span:nth-child(2) {
-            opacity: 0;
-        }
-
-        .hamburger.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(7px, -6px);
-        }
-
-        .hero-content {
-            grid-template-columns: 1fr;
-            text-align: center;
-            gap: 2rem;
-        }
-
-        .hero-title {
-            font-size: 2.5rem;
-        }
-
-        .section-title {
-            font-size: 2rem;
-        }
-
-        .contact-content {
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        .footer-content {
-            flex-direction: column;
-            text-align: center;
-        }
-
-        .hero-buttons {
-            justify-content: center;
-        }
-    }
-
-    @media (max-width: 480px) {
-        .container {
-            padding: 0 1rem;
-        }
-
-        .hero-title {
-            font-size: 2rem;
-        }
-
-        .section-title {
-            font-size: 1.8rem;
-        }
-
-        .btn {
-            padding: 0.8rem 1.5rem;
-            font-size: 0.9rem;
-        }
-    }
-
-    /* Scrollbar Styling */
-    ::-webkit-scrollbar {
-        width: 8px;
-    }
-
-    ::-webkit-scrollbar-track {
-        background: var(--bg-secondary);
-    }
-
-    ::-webkit-scrollbar-thumb {
-        background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-        border-radius: 10px;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-        background: var(--primary-color);
-    }
-
-    /* Loading Animation */
-    @keyframes fadeInUp {
-        from {
-            opacity: 0;
-            transform: translateY(30px);
-        }
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    }
-
-    .fade-in-up {
-        animation: fadeInUp 0.8s ease forwards;
-    }
-
-    /* Custom Animations */
-    .animate-on-scroll {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: all 0.8s ease;
-    }
-
-    .animate-on-scroll.visible {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    </style>
-
     <script>
-    // Theme Toggle
-    const themeToggle = document.getElementById('themeToggle');
-    const body = document.body;
-    
-    themeToggle.addEventListener('click', () => {
-        body.classList.toggle('light-mode');
-        const icon = themeToggle.querySelector('i');
+        // Enhanced JavaScript with more futuristic features
         
-        if (body.classList.contains('light-mode')) {
-            icon.className = 'fas fa-sun';
-            localStorage.setItem('theme', 'light');
-        } else {
-            icon.className = 'fas fa-moon';
-            localStorage.setItem('theme', 'dark');
+        // Terminal-style loading animation
+        function terminalLoading() {
+            const commands = [
+                "Initializing NeuroTech systems...",
+                "Loading AI modules...",
+                "Connecting to quantum network...",
+                "Blockchain protocols active...",
+                "Systems online. Welcome to the future."
+            ];
+            
+            let currentCommand = 0;
+            const terminal = document.createElement('div');
+            terminal.className = 'fixed top-0 left-0 w-full h-full bg-black z-50 flex items-center justify-center jetbrains text-green-400';
+            terminal.innerHTML = '<div id="terminal-text"></div><span class="animate-pulse">_</span>';
+            document.body.appendChild(terminal);
+            
+            function typeCommand() {
+                if (currentCommand < commands.length) {
+                    const text = commands[currentCommand];
+                    const terminalText = document.getElementById('terminal-text');
+                    let i = 0;
+                    
+                    const typeInterval = setInterval(() => {
+                        terminalText.innerHTML = `> ${text.substring(0, i)}`;
+                        i++;
+                        if (i > text.length) {
+                            clearInterval(typeInterval);
+                            setTimeout(() => {
+                                currentCommand++;
+                                if (currentCommand < commands.length) {
+                                    terminalText.innerHTML += '<br>';
+                                    typeCommand();
+                                } else {
+                                    setTimeout(() => {
+                                        terminal.style.opacity = '0';
+                                        setTimeout(() => terminal.remove(), 500);
+                                    }, 1000);
+                                }
+                            }, 800);
+                        }
+                    }, 50);
+                }
+            }
+            
+            typeCommand();
         }
-    });
 
-    // Load saved theme
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'light') {
-        body.classList.add('light-mode');
-        themeToggle.querySelector('i').className = 'fas fa-sun';
-    }
+        // Advanced particle system
+        function createAdvancedParticles() {
+            const canvas = document.createElement('canvas');
+            canvas.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: -1;
+                opacity: 0.3;
+            `;
+            document.body.appendChild(canvas);
 
-    // Mobile Menu Toggle
-    const hamburger = document.getElementById('hamburger');
-    const navMenu = document.querySelector('.nav-menu');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
 
-    hamburger.addEventListener('click', () => {
-        hamburger.classList.toggle('active');
-        navMenu.classList.toggle('active');
-    });
+            const particles = [];
+            const particleCount = 150;
 
-    // Close mobile menu when clicking on a link
-    document.querySelectorAll('.nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-            hamburger.classList.remove('active');
-            navMenu.classList.remove('active');
-        });
-    });
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * canvas.width;
+                    this.y = Math.random() * canvas.height;
+                    this.size = Math.random() * 2 + 1;
+                    this.speedX = (Math.random() - 0.5) * 2;
+                    this.speedY = (Math.random() - 0.5) * 2;
+                    this.opacity = Math.random() * 0.5 + 0.2;
+                }
 
-    // Smooth Scrolling
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
-            if (target) {
-                target.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
+                update() {
+                    this.x += this.speedX;
+                    this.y += this.speedY;
+
+                    if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+                    if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+                }
+
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255, 255, 255, ${this.opacity})`;
+                    ctx.fill();
+                }
+            }
+
+            // Initialize particles
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                particles.forEach(particle => {
+                    particle.update();
+                    particle.draw();
+                });
+
+                // Connect nearby particles
+                particles.forEach((particle, index) => {
+                    for (let j = index + 1; j < particles.length; j++) {
+                        const dx = particle.x - particles[j].x;
+                        const dy = particle.y - particles[j].y;
+                        const distance = Math.sqrt(dx * dx + dy * dy);
+
+                        if (distance < 100) {
+                            ctx.beginPath();
+                            ctx.moveTo(particle.x, particle.y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(255, 255, 255, ${0.1 - distance / 1000})`;
+                            ctx.lineWidth = 0.5;
+                            ctx.stroke();
+                        }
+                    }
+                });
+
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        }
+
+        // Enhanced glitch effect
+        function enhancedGlitchEffect() {
+            const glitchElements = document.querySelectorAll('.glitch-text');
+            
+            glitchElements.forEach(element => {
+                const originalText = element.textContent;
+                const glitchChars = '!@#$%^&*()_+-=[]{}|;:,.<>?ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+                
+                let glitchInterval;
+                
+                function startGlitch() {
+                    let iterations = 0;
+                    const maxIterations = originalText.length;
+                    
+                    glitchInterval = setInterval(() => {
+                        element.textContent = originalText
+                            .split('')
+                            .map((char, index) => {
+                                if (index < iterations) {
+                                    return originalText[index];
+                                }
+                                return glitchChars[Math.floor(Math.random() * glitchChars.length)];
+                            })
+                            .join('');
+
+                        if (iterations >= maxIterations) {
+                            clearInterval(glitchInterval);
+                            element.textContent = originalText;
+                        }
+
+                        iterations += 0.5;
+                    }, 30);
+                }
+                
+                // Random glitch trigger
+                setInterval(() => {
+                    if (Math.random() < 0.1) {
+                        startGlitch();
+                    }
+                }, 3000);
+            });
+        }
+
+       // Smooth scrolling with custom easing
+        function smoothScrollTo(target, duration = 1000) {
+            const targetElement = document.querySelector(target);
+            if (!targetElement) return;
+
+            const startPosition = window.pageYOffset;
+            const targetPosition = targetElement.getBoundingClientRect().top + startPosition - 100;
+            const distance = targetPosition - startPosition;
+            let startTime = null;
+
+            function ease(t, b, c, d) {
+                t /= d / 2;
+                if (t < 1) return c / 2 * t * t + b;
+                t--;
+                return -c / 2 * (t * (t - 2) - 1) + b;
+            }
+
+            function animation(currentTime) {
+                if (startTime === null) startTime = currentTime;
+                const timeElapsed = currentTime - startTime;
+                const run = ease(timeElapsed, startPosition, distance, duration);
+                
+                window.scrollTo(0, run);
+                
+                if (timeElapsed < duration) {
+                    requestAnimationFrame(animation);
+                }
+            }
+
+            requestAnimationFrame(animation);
+        }
+
+        // Enhanced navbar scroll effect
+        function enhancedNavbarEffect() {
+            const navbar = document.querySelector('.navbar');
+            let lastScrollTop = 0;
+            let ticking = false;
+
+            function updateNavbar() {
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                
+                if (scrollTop > 100) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+
+                // Hide navbar when scrolling down, show when scrolling up
+                if (scrollTop > lastScrollTop && scrollTop > 200) {
+                    navbar.style.transform = 'translateX(-50%) translateY(-100%)';
+                } else {
+                    navbar.style.transform = 'translateX(-50%) translateY(0)';
+                }
+
+                lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+                ticking = false;
+            }
+
+            window.addEventListener('scroll', () => {
+                if (!ticking) {
+                    requestAnimationFrame(updateNavbar);
+                    ticking = true;
+                }
+            });
+        }
+
+        // Counter animation with terminal-style effect
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counter = entry.target;
+                        const target = parseInt(counter.textContent.replace(/[^\d]/g, ''));
+                        let current = 0;
+                        const increment = target / 100;
+                        const suffix = counter.textContent.replace(/[0-9]/g, '');
+
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current >= target) {
+                                counter.textContent = target + suffix;
+                                clearInterval(timer);
+                            } else {
+                                counter.textContent = Math.ceil(current) + suffix;
+                            }
+                        }, 50);
+
+                        observer.unobserve(counter);
+                    }
+                });
+            }, { threshold: 0.7 });
+
+            counters.forEach(counter => observer.observe(counter));
+        }
+
+        // Advanced form handling with validation
+        function handleContactForm() {
+            const form = document.getElementById('contactForm');
+            if (!form) return;
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                const submitButton = form.querySelector('button[type="submit"]');
+                const submitText = submitButton.querySelector('.submit-text');
+                const originalText = submitText.textContent;
+
+                // Simulate terminal-style submission
+                const loadingStates = [
+                    'PROCESSING...',
+                    'ENCRYPTING DATA...',
+                    'UPLOADING TO CLOUD...',
+                    'VALIDATING INPUTS...',
+                    'MESSAGE SENT!'
+                ];
+
+                let currentState = 0;
+                
+                submitButton.disabled = true;
+                submitButton.classList.add('animate-pulse');
+
+                const loadingInterval = setInterval(() => {
+                    if (currentState < loadingStates.length) {
+                        submitText.textContent = loadingStates[currentState];
+                        currentState++;
+                    } else {
+                        clearInterval(loadingInterval);
+                        setTimeout(() => {
+                            submitText.textContent = originalText;
+                            submitButton.disabled = false;
+                            submitButton.classList.remove('animate-pulse');
+                            form.reset();
+                            
+                            // Show success notification
+                            showNotification('Pesan berhasil dikirim! Tim kami akan menghubungi Anda dalam 2 jam.', 'success');
+                        }, 2000);
+                    }
+                }, 800);
+            });
+
+            // Real-time validation
+            const inputs = form.querySelectorAll('input, select, textarea');
+            inputs.forEach(input => {
+                input.addEventListener('blur', validateInput);
+                input.addEventListener('input', clearValidationError);
+            });
+
+            function validateInput(e) {
+                const input = e.target;
+                const value = input.value.trim();
+                
+                // Remove existing error
+                clearValidationError({ target: input });
+
+                if (input.required && !value) {
+                    showInputError(input, 'Field ini wajib diisi');
+                    return;
+                }
+
+                if (input.type === 'email' && value && !isValidEmail(value)) {
+                    showInputError(input, 'Format email tidak valid');
+                    return;
+                }
+
+                // Add success indicator
+                input.classList.add('border-green-500');
+            }
+
+            function clearValidationError(e) {
+                const input = e.target;
+                input.classList.remove('border-red-500', 'border-green-500');
+                
+                const errorMsg = input.parentNode.querySelector('.error-message');
+                if (errorMsg) {
+                    errorMsg.remove();
+                }
+            }
+
+            function showInputError(input, message) {
+                input.classList.add('border-red-500');
+                
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error-message text-red-400 text-xs mt-1 jetbrains';
+                errorDiv.textContent = `> Error: ${message}`;
+                
+                input.parentNode.appendChild(errorDiv);
+            }
+
+            function isValidEmail(email) {
+                return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+            }
+        }
+
+        // Notification system
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-24 right-6 glass p-6 rounded-xl z-50 transform translate-x-full transition-transform duration-500 ${
+                type === 'success' ? 'border-green-400' : 
+                type === 'error' ? 'border-red-400' : 'border-white border-opacity-20'
+            }`;
+            
+            notification.innerHTML = `
+                <div class="flex items-center space-x-3">
+                    <i class="fas ${
+                        type === 'success' ? 'fa-check-circle text-green-400' : 
+                        type === 'error' ? 'fa-exclamation-circle text-red-400' : 'fa-info-circle text-blue-400'
+                    }"></i>
+                    <p class="text-sm">${message}</p>
+                    <button class="ml-4 text-gray-400 hover:text-white" onclick="this.parentElement.parentElement.remove()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            `;
+
+            document.body.appendChild(notification);
+
+            // Animate in
+            setTimeout(() => {
+                notification.classList.remove('translate-x-full');
+            }, 100);
+
+            // Auto remove
+            setTimeout(() => {
+                notification.classList.add('translate-x-full');
+                setTimeout(() => notification.remove(), 500);
+            }, 5000);
+        }
+
+        // Matrix rain effect
+        function createMatrixRain() {
+            const canvas = document.createElement('canvas');
+            canvas.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: -2;
+                opacity: 0.1;
+            `;
+            document.body.appendChild(canvas);
+
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+
+            const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()_+-=[]{}|;:,.<>?';
+            const fontSize = 14;
+            const columns = canvas.width / fontSize;
+            const drops = [];
+
+            for (let i = 0; i < columns; i++) {
+                drops[i] = 1;
+            }
+
+            function draw() {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                ctx.fillStyle = '#00ff00';
+                ctx.font = `${fontSize}px monospace`;
+
+                for (let i = 0; i < drops.length; i++) {
+                    const text = characters[Math.floor(Math.random() * characters.length)];
+                    ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                    if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                        drops[i] = 0;
+                    }
+                    drops[i]++;
+                }
+            }
+
+            setInterval(draw, 35);
+        }
+
+        // Advanced scroll animations
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            // Observe all animated elements
+            const animatedElements = document.querySelectorAll('.glass, .service-card, .portfolio-item, .timeline-item');
+            animatedElements.forEach(el => {
+                el.classList.add('opacity-0', 'transform', 'translate-y-8');
+                observer.observe(el);
+            });
+
+            // Add CSS for animations
+            const style = document.createElement('style');
+            style.textContent = `
+                .animate-in {
+                    opacity: 1 !important;
+                    transform: translateY(0) !important;
+                    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+                }
+            `;
+            document.head.appendChild(style);
+        }
+
+        // Cursor trail effect
+        function createCursorTrail() {
+            const trail = [];
+            const trailLength = 20;
+
+            for (let i = 0; i < trailLength; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'cursor-trail';
+                dot.style.cssText = `
+                    position: fixed;
+                    width: 4px;
+                    height: 4px;
+                    background: rgba(255, 255, 255, ${1 - i / trailLength});
+                    border-radius: 50%;
+                    pointer-events: none;
+                    z-index: 9999;
+                    transition: all 0.1s ease-out;
+                `;
+                document.body.appendChild(dot);
+                trail.push(dot);
+            }
+
+            let mouseX = 0, mouseY = 0;
+
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+            });
+
+            function animateTrail() {
+                let x = mouseX;
+                let y = mouseY;
+
+                trail.forEach((dot, index) => {
+                    const nextDot = trail[index + 1] || trail[0];
+                    
+                    dot.style.left = x - 2 + 'px';
+                    dot.style.top = y - 2 + 'px';
+                    
+                    x += (parseFloat(nextDot.style.left) - x) * 0.3;
+                    y += (parseFloat(nextDot.style.top) - y) * 0.3;
+                });
+
+                requestAnimationFrame(animateTrail);
+            }
+
+            animateTrail();
+        }
+
+        // Typing effect for hero section
+        function typewriterEffect() {
+            const texts = [
+                "TRANSFORMASI DIGITAL MASA DEPAN",
+                "ARTIFICIAL INTELLIGENCE SOLUTIONS", 
+                "BLOCKCHAIN TECHNOLOGY PIONEERS",
+                "QUANTUM COMPUTING REVOLUTION"
+            ];
+            
+            const typeElement = document.querySelector('.typewriter-text');
+            if (!typeElement) return;
+
+            let textIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+
+            function type() {
+                const currentText = texts[textIndex];
+                
+                if (!isDeleting) {
+                    typeElement.textContent = currentText.substring(0, charIndex);
+                    charIndex++;
+
+                    if (charIndex > currentText.length) {
+                        isDeleting = true;
+                        setTimeout(type, 2000);
+                        return;
+                    }
+                } else {
+                    typeElement.textContent = currentText.substring(0, charIndex);
+                    charIndex--;
+
+                    if (charIndex < 0) {
+                        isDeleting = false;
+                        textIndex = (textIndex + 1) % texts.length;
+                        setTimeout(type, 500);
+                        return;
+                    }
+                }
+
+                setTimeout(type, isDeleting ? 50 : 100);
+            }
+
+            type();
+        }
+
+        // Audio feedback system
+        function initAudioFeedback() {
+            const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+
+            function playBeep(frequency = 800, duration = 200, type = 'sine') {
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+
+                oscillator.frequency.value = frequency;
+                oscillator.type = type;
+
+                gainNode.gain.setValueAtTime(0.1, audioContext.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + duration / 1000);
+
+                oscillator.start(audioContext.currentTime);
+                oscillator.stop(audioContext.currentTime + duration / 1000);
+            }
+
+            // Add sound to buttons and links
+            document.querySelectorAll('button, .btn-futuristic, .glass').forEach(element => {
+                element.addEventListener('mouseenter', () => playBeep(1200, 100));
+                element.addEventListener('click', () => playBeep(800, 150));
+            });
+        }
+
+        // Performance monitoring
+        function initPerformanceMonitoring() {
+            const perfData = {
+                loadTime: Date.now(),
+                interactions: 0,
+                errors: 0
+            };
+
+            // Monitor interactions
+            document.addEventListener('click', () => {
+                perfData.interactions++;
+            });
+
+            // Monitor errors
+            window.addEventListener('error', () => {
+                perfData.errors++;
+                console.warn('NeuroTech: Error detected, switching to fallback mode');
+            });
+
+            // Performance report
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    const loadTime = Date.now() - perfData.loadTime;
+                    console.log(`NeuroTech Performance Report:
+                        - Load Time: ${loadTime}ms
+                        - Page Ready: ${loadTime < 3000 ? 'OPTIMAL' : 'NEEDS OPTIMIZATION'}
+                        - System Status: OPERATIONAL`);
+                }, 1000);
+            });
+        }
+
+        // Initialize all systems
+        document.addEventListener('DOMContentLoaded', () => {
+            // Start terminal loading
+            terminalLoading();
+
+            // Initialize core systems
+            setTimeout(() => {
+                createAdvancedParticles();
+                enhancedGlitchEffect();
+                enhancedNavbarEffect();
+                animateCounters();
+                handleContactForm();
+                initScrollAnimations();
+                createCursorTrail();
+                typewriterEffect();
+                initPerformanceMonitoring();
+                
+                // Matrix effect (optional - can be resource intensive)
+                if (window.innerWidth > 768) {
+                    createMatrixRain();
+                }
+
+                // Audio feedback (only after user interaction)
+                document.addEventListener('click', initAudioFeedback, { once: true });
+            }, 2000);
+
+            // Navigation click handlers
+            document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const target = link.getAttribute('href');
+                    smoothScrollTo(target);
+                });
+            });
+
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.md\\:hidden button');
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    // Add mobile menu functionality here
+                    showNotification('Mobile menu - Coming soon!', 'info');
                 });
             }
-        });
-    });
 
-    // Navbar Scroll Effect
-    window.addEventListener('scroll', () => {
-        const navbar = document.querySelector('.navbar');
-        if (window.scrollY > 100) {
-            navbar.style.background = 'rgba(0, 0, 0, 0.9)';
-            navbar.style.backdropFilter = 'blur(20px)';
-        } else {
-            navbar.style.background = 'rgba(255, 255, 255, 0.05)';
-            navbar.style.backdropFilter = 'blur(20px)';
-        }
-    });
-
-    // Animated Counter
-    function animateCounter() {
-        const counters = document.querySelectorAll('.stat-number');
-        
-        counters.forEach(counter => {
-            const target = parseInt(counter.getAttribute('data-target'));
-            const increment = target / 200;
-            let current = 0;
-            
-            const updateCounter = () => {
-                if (current < target) {
-                    current += increment;
-                    counter.textContent = Math.floor(current);
-                    requestAnimationFrame(updateCounter);
-                } else {
-                    counter.textContent = target;
-                }
-            };
-            
-            updateCounter();
-        });
-    }
-
-    // Scroll Animation Observer
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                
-                // Trigger counter animation for stats section
-                if (entry.target.classList.contains('stats')) {
-                    setTimeout(animateCounter, 300);
-                }
-            }
-        });
-    }, observerOptions);
-
-    // Observe elements for animation
-    document.addEventListener('DOMContentLoaded', () => {
-        const elementsToAnimate = document.querySelectorAll('.glass-card, .service-item, .tech-item, .team-member, .stats');
-        elementsToAnimate.forEach(el => {
-            el.classList.add('animate-on-scroll');
-            observer.observe(el);
-        });
-    });
-
-    // Particle System
-    function createParticles() {
-        const particleContainer = document.querySelector('.hero-particles');
-        const particleCount = 50;
-        
-        for (let i = 0; i < particleCount; i++) {
-            const particle = document.createElement('div');
-            particle.className = 'particle';
-            particle.style.cssText = `
-                position: absolute;
-                width: ${Math.random() * 4 + 1}px;
-                height: ${Math.random() * 4 + 1}px;
-                background: ${Math.random() > 0.5 ? '#00ffff' : '#ff00ff'};
-                border-radius: 50%;
-                left: ${Math.random() * 100}%;
-                top: ${Math.random() * 100}%;
-                opacity: ${Math.random() * 0.8 + 0.2};
-                animation: float-particle ${Math.random() * 10 + 5}s linear infinite;
-            `;
-            particleContainer.appendChild(particle);
-        }
-    }
-
-    // Add particle animation CSS
-    const style = document.createElement('style');
-    style.textContent = `
-        @keyframes float-particle {
-            0% { transform: translateY(0px) translateX(0px); opacity: 0; }
-            10% { opacity: 1; }
-            90% { opacity: 1; }
-            100% { transform: translateY(-100px) translateX(${Math.random() * 100 - 50}px); opacity: 0; }
-        }
-        .particle {
-            pointer-events: none;
-        }
-    `;
-    document.head.appendChild(style);
-
-    // Initialize particles
-    document.addEventListener('DOMContentLoaded', createParticles);
-
-    // Form Submission
-    document.querySelector('.contact-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        // Simulate form submission
-        const submitBtn = e.target.querySelector('button[type="submit"]');
-        const originalText = submitBtn.innerHTML;
-        
-        submitBtn.innerHTML = '<span>Mengirim...</span><i class="fas fa-spinner fa-spin"></i>';
-        submitBtn.disabled = true;
-        
-        setTimeout(() => {
-            submitBtn.innerHTML = '<span>Terkirim!</span><i class="fas fa-check"></i>';
-            setTimeout(() => {
-                submitBtn.innerHTML = originalText;
-                submitBtn.disabled = false;
-                e.target.reset();
-            }, 2000);
-        }, 2000);
-    });
-
-    // Add hover sound effect (optional)
-    document.querySelectorAll('.glass-btn, .glass-card').forEach(element => {
-        element.addEventListener('mouseenter', () => {
-            // You can add sound effects here if needed
-            element.style.transform = element.style.transform.includes('scale') ? 
-                element.style.transform : element.style.transform + ' scale(1.02)';
-        });
-        
-        element.addEventListener('mouseleave', () => {
-            element.style.transform = element.style.transform.replace(' scale(1.02)', '');
-        });
-    });
-
-    // Performance optimization for animations
-    let ticking = false;
-    
-    function updateAnimations() {
-        // Update any performance-heavy animations here
-        ticking = false;
-    }
-    
-    function requestTick() {
-        if (!ticking) {
-            requestAnimationFrame(updateAnimations);
-            ticking = true;
-        }
-    }
-
-    // Optimize scroll events
-    let isScrolling = false;
-    window.addEventListener('scroll', () => {
-        if (!isScrolling) {
-            window.requestAnimationFrame(() => {
-                // Scroll-based animations here
-                isScrolling = false;
+            // Quick action buttons
+            document.querySelectorAll('[onclick*="START CHAT"], [onclick*="SCHEDULE CALL"], [onclick*="BOOK NOW"]').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const action = btn.textContent.trim();
+                    showNotification(`${action} - Redirecting to specialized portal...`, 'info');
+                });
             });
-            isScrolling = true;
-        }
-    });
 
-    // Add loading screen fade out
-    window.addEventListener('load', () => {
-        document.body.classList.add('loaded');
-        
-        // Trigger initial animations
-        setTimeout(() => {
-            document.querySelectorAll('.fade-in-up').forEach((el, index) => {
-                setTimeout(() => {
-                    el.style.animationDelay = `${index * 0.1}s`;
-                }, index * 100);
+            // Console welcome message
+            console.log(`%c
+    ███╗   ██╗███████╗██╗   ██╗██████╗  ██████╗ ████████╗███████╗ ██████╗██╗  ██╗
+    ████╗  ██║██╔════╝██║   ██║██╔══██╗██╔═══██╗╚══██╔══╝██╔════╝██╔════╝██║  ██║
+    ██╔██╗ ██║█████╗  ██║   ██║██████╔╝██║   ██║   ██║   █████╗  ██║     ███████║
+    ██║╚██╗██║██╔══╝  ██║   ██║██╔══██╗██║   ██║   ██║   ██╔══╝  ██║     ██╔══██║
+    ██║ ╚████║███████╗╚██████╔╝██║  ██║╚██████╔╝   ██║   ███████╗╚██████╗██║  ██║
+    ╚═╝  ╚═══╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚══════╝ ╚═════╝╚═╝  ╚═╝
+                                                                                    
+    Welcome to NeuroTech - Future Technology Solutions
+    System Version: 2024.08 | Status: OPERATIONAL
+    `, 'color: #00ff00; font-family: monospace;');
+            
+            console.log('%cSystem initialized successfully. All modules loaded.', 'color: #ffffff; background: #1a1a1a; padding: 10px; border-radius: 5px;');
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            // Update canvas sizes if needed
+            const canvases = document.querySelectorAll('canvas');
+            canvases.forEach(canvas => {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
             });
-        }, 500);
-    });
-    </script>
-</body>
-</html>
+        });
+
+        // Service worker registration for PWA capabilities
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('NeuroTech SW registered:', registration);
+                    })
+                    .catch(error => {
+                        console.log('NeuroTech SW registration failed:', error);
+                    });
+            });
+        }
+        
